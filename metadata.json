@@ -1,0 +1,6 @@
+{
+  "name": "Ganita Manjari - Grade 9 Math Quiz Portal",
+  "description": "NCERT Grade 9 Mathematics Quiz & Assessment Portal featuring daily 10-question limits, visual diagrams for every question, anti-copy/anti-tab switch security, live timers, and teacher dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
